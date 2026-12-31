@@ -4047,28 +4047,28 @@
       }
     ],
     "specs": {
-      "MaxSizeGiB": "65536",
-      "redundancy": "LRS",
-      "MaxValueOfMaxShares": "15",
+      "MaxIopsReadOnly": "80000",
       "PlatformFaultDomainCount": "2",
-      "MaxIOSizeKiBps": "256",
+      "MaxBandwidthMBpsReadOnly": "2000",
       "name": "PremiumV2",
       "tier": "PremiumV2",
-      "MaxBandwidthMBpsReadOnly": "2000",
+      "MaxIOpsReadWrite": "80000",
+      "MinIopsReadOnly": "3000",
       "MinIopsPerGiBReadWrite": "1",
+      "MinBandwidthMBpsReadOnly": "125",
+      "MaxSizeGiB": "65536",
+      "MaxIopsPerGiBReadOnly": "500",
+      "MaxIOSizeKiBps": "256",
+      "MinSizeGiB": "1",
+      "MaxValueOfMaxShares": "15",
+      "MaxIopsPerGiBReadWrite": "500",
+      "MinIOpsReadWrite": "3000",
+      "MinIOSizeKiBps": "4",
+      "BillingPartitionSizes": "1, 2, 3, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536",
       "MaxBandwidthMBpsReadWrite": "2000",
       "MinIopsPerGiBReadOnly": "1",
-      "MinSizeGiB": "1",
-      "MinBandwidthMBpsReadOnly": "125",
-      "MinIopsReadOnly": "3000",
-      "BillingPartitionSizes": "1, 2, 3, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536",
-      "MaxIopsPerGiBReadOnly": "500",
-      "MaxIOpsReadWrite": "80000",
-      "MaxIopsReadOnly": "80000",
-      "MaxIopsPerGiBReadWrite": "500",
-      "MinBandwidthMBpsReadWrite": "125",
-      "MinIOSizeKiBps": "4",
-      "MinIOpsReadWrite": "3000"
+      "redundancy": "LRS",
+      "MinBandwidthMBpsReadWrite": "125"
     }
   },
   "P1_LRS": {
@@ -5622,20 +5622,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "0",
-      "MaxSizeGiB": "4",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "LRS",
-      "name": "P1",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P1",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "0",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "4",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -6616,20 +6616,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "0",
-      "MaxSizeGiB": "4",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "ZRS",
-      "name": "P1",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P1",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "0",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "4",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -8206,20 +8206,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "64",
-      "MaxSizeGiB": "128",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": "5400000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "100",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "P10",
       "BurstCreditBucketSizeInGiB": "123",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "500",
+      "MaxBurstIops": "3500",
+      "MinIOps": "500",
+      "name": "P10",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "64",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "128",
+      "MinBandwidthMBps": "100",
+      "BurstCreditBucketSizeInIO": "5400000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "100"
     }
   },
@@ -9200,20 +9200,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "64",
-      "MaxSizeGiB": "128",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": "5400000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "100",
-      "MaxIOps": "500",
-      "redundancy": "ZRS",
-      "name": "P10",
       "BurstCreditBucketSizeInGiB": "123",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "500",
+      "MaxBurstIops": "3500",
+      "MinIOps": "500",
+      "name": "P10",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "64",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "128",
+      "MinBandwidthMBps": "100",
+      "BurstCreditBucketSizeInIO": "5400000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "100"
     }
   },
@@ -10790,20 +10790,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "128",
-      "MaxSizeGiB": "256",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "1100",
-      "BurstCreditBucketSizeInIO": "4320000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "125",
-      "MaxIOps": "1100",
-      "redundancy": "LRS",
-      "name": "P15",
       "BurstCreditBucketSizeInGiB": "79",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "1100",
+      "MaxBurstIops": "3500",
+      "MinIOps": "1100",
+      "name": "P15",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "128",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "256",
+      "MinBandwidthMBps": "125",
+      "BurstCreditBucketSizeInIO": "4320000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "125"
     }
   },
@@ -11784,20 +11784,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "128",
-      "MaxSizeGiB": "256",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "1100",
-      "BurstCreditBucketSizeInIO": "4320000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "125",
-      "MaxIOps": "1100",
-      "redundancy": "ZRS",
-      "name": "P15",
       "BurstCreditBucketSizeInGiB": "79",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "1100",
+      "MaxBurstIops": "3500",
+      "MinIOps": "1100",
+      "name": "P15",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "128",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "256",
+      "MinBandwidthMBps": "125",
+      "BurstCreditBucketSizeInIO": "4320000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "125"
     }
   },
@@ -13352,20 +13352,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "4",
-      "MaxSizeGiB": "8",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "LRS",
-      "name": "P2",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P2",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "4",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "8",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -14346,20 +14346,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "4",
-      "MaxSizeGiB": "8",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "ZRS",
-      "name": "P2",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P2",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "4",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "8",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -15936,20 +15936,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "256",
-      "MaxSizeGiB": "512",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "2300",
-      "BurstCreditBucketSizeInIO": "2160000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "150",
-      "MaxIOps": "2300",
-      "redundancy": "LRS",
-      "name": "P20",
       "BurstCreditBucketSizeInGiB": "35",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "2300",
+      "MaxBurstIops": "3500",
+      "MinIOps": "2300",
+      "name": "P20",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "256",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "512",
+      "MinBandwidthMBps": "150",
+      "BurstCreditBucketSizeInIO": "2160000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "150"
     }
   },
@@ -16930,20 +16930,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "256",
-      "MaxSizeGiB": "512",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "2300",
-      "BurstCreditBucketSizeInIO": "2160000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "150",
-      "MaxIOps": "2300",
-      "redundancy": "ZRS",
-      "name": "P20",
       "BurstCreditBucketSizeInGiB": "35",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "2300",
+      "MaxBurstIops": "3500",
+      "MinIOps": "2300",
+      "name": "P20",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "256",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "512",
+      "MinBandwidthMBps": "150",
+      "BurstCreditBucketSizeInIO": "2160000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "150"
     }
   },
@@ -18498,20 +18498,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "8",
-      "MaxSizeGiB": "16",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "LRS",
-      "name": "P3",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P3",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "8",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "16",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -19492,20 +19492,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "8",
-      "MaxSizeGiB": "16",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "ZRS",
-      "name": "P3",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P3",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "8",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "16",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -22285,20 +22285,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "512",
-      "MaxSizeGiB": "1024",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "5000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "200",
-      "MaxIOps": "5000",
-      "redundancy": "LRS",
-      "name": "P30",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "5000",
+      "MaxBurstIops": null,
+      "MinIOps": "5000",
+      "name": "P30",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "512",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "1024",
+      "MinBandwidthMBps": "200",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "200"
     }
   },
@@ -23279,20 +23279,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "512",
-      "MaxSizeGiB": "1024",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "5000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "200",
-      "MaxIOps": "5000",
-      "redundancy": "ZRS",
-      "name": "P30",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "5000",
+      "MaxBurstIops": null,
+      "MinIOps": "5000",
+      "name": "P30",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "512",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "1024",
+      "MinBandwidthMBps": "200",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "200"
     }
   },
@@ -24869,20 +24869,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "16",
-      "MaxSizeGiB": "32",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "LRS",
-      "name": "P4",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P4",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "16",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "32",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -25863,20 +25863,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "16",
-      "MaxSizeGiB": "32",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "120",
-      "BurstCreditBucketSizeInIO": "6084000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "25",
-      "MaxIOps": "120",
-      "redundancy": "ZRS",
-      "name": "P4",
       "BurstCreditBucketSizeInGiB": "255",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "120",
+      "MaxBurstIops": "3500",
+      "MinIOps": "120",
+      "name": "P4",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "16",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "32",
+      "MinBandwidthMBps": "25",
+      "BurstCreditBucketSizeInIO": "6084000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "25"
     }
   },
@@ -29737,20 +29737,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "1024",
-      "MaxSizeGiB": "2048",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "7500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "250",
-      "MaxIOps": "7500",
-      "redundancy": "LRS",
-      "name": "P40",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "7500",
+      "MaxBurstIops": null,
+      "MinIOps": "7500",
+      "name": "P40",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "1024",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "2048",
+      "MinBandwidthMBps": "250",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "250"
     }
   },
@@ -30731,20 +30731,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "1024",
-      "MaxSizeGiB": "2048",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "7500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "250",
-      "MaxIOps": "7500",
-      "redundancy": "ZRS",
-      "name": "P40",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "7500",
+      "MaxBurstIops": null,
+      "MinIOps": "7500",
+      "name": "P40",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "1024",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "2048",
+      "MinBandwidthMBps": "250",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "250"
     }
   },
@@ -34605,20 +34605,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "2048",
-      "MaxSizeGiB": "4096",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "7500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "250",
-      "MaxIOps": "7500",
-      "redundancy": "LRS",
-      "name": "P50",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "7500",
+      "MaxBurstIops": null,
+      "MinIOps": "7500",
+      "name": "P50",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "2048",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "4096",
+      "MinBandwidthMBps": "250",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "250"
     }
   },
@@ -35599,20 +35599,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "2048",
-      "MaxSizeGiB": "4096",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "7500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "250",
-      "MaxIOps": "7500",
-      "redundancy": "ZRS",
-      "name": "P50",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "7500",
+      "MaxBurstIops": null,
+      "MinIOps": "7500",
+      "name": "P50",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "2048",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "4096",
+      "MinBandwidthMBps": "250",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "250"
     }
   },
@@ -37189,20 +37189,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "32",
-      "MaxSizeGiB": "64",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "240",
-      "BurstCreditBucketSizeInIO": "5868000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "50",
-      "MaxIOps": "240",
-      "redundancy": "LRS",
-      "name": "P6",
       "BurstCreditBucketSizeInGiB": "211",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "240",
+      "MaxBurstIops": "3500",
+      "MinIOps": "240",
+      "name": "P6",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "32",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "64",
+      "MinBandwidthMBps": "50",
+      "BurstCreditBucketSizeInIO": "5868000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "50"
     }
   },
@@ -38183,20 +38183,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "32",
-      "MaxSizeGiB": "64",
       "MaxBurstBandwidthMBps": "170",
-      "MinIOps": "240",
-      "BurstCreditBucketSizeInIO": "5868000",
-      "MaxBurstIops": "3500",
-      "MinBandwidthMBps": "50",
-      "MaxIOps": "240",
-      "redundancy": "ZRS",
-      "name": "P6",
       "BurstCreditBucketSizeInGiB": "211",
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "3",
+      "MaxIOps": "240",
+      "MaxBurstIops": "3500",
+      "MinIOps": "240",
+      "name": "P6",
       "MaxBurstDurationInMin": "30",
+      "MinSizeGiB": "32",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "64",
+      "MinBandwidthMBps": "50",
+      "BurstCreditBucketSizeInIO": "5868000",
+      "MaxValueOfMaxShares": "3",
       "MaxBandwidthMBps": "50"
     }
   },
@@ -42012,20 +42012,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "4096",
-      "MaxSizeGiB": "8192",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "16000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "500",
-      "MaxIOps": "16000",
-      "redundancy": "LRS",
-      "name": "P60",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "16000",
+      "MaxBurstIops": null,
+      "MinIOps": "16000",
+      "name": "P60",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "4096",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "8192",
+      "MinBandwidthMBps": "500",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "500"
     }
   },
@@ -43006,20 +43006,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "4096",
-      "MaxSizeGiB": "8192",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "16000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "500",
-      "MaxIOps": "16000",
-      "redundancy": "ZRS",
-      "name": "P60",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "16000",
+      "MaxBurstIops": null,
+      "MinIOps": "16000",
+      "name": "P60",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "4096",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "8192",
+      "MinBandwidthMBps": "500",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "500"
     }
   },
@@ -46858,20 +46858,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "8192",
-      "MaxSizeGiB": "16384",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "18000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "750",
-      "MaxIOps": "18000",
-      "redundancy": "LRS",
-      "name": "P70",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "18000",
+      "MaxBurstIops": null,
+      "MinIOps": "18000",
+      "name": "P70",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "8192",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "16384",
+      "MinBandwidthMBps": "750",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "750"
     }
   },
@@ -47852,20 +47852,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "8192",
-      "MaxSizeGiB": "16384",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "18000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "750",
-      "MaxIOps": "18000",
-      "redundancy": "ZRS",
-      "name": "P70",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "18000",
+      "MaxBurstIops": null,
+      "MinIOps": "18000",
+      "name": "P70",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "8192",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "16384",
+      "MinBandwidthMBps": "750",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "750"
     }
   },
@@ -51704,20 +51704,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "16384",
-      "MaxSizeGiB": "32767",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "20000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "900",
-      "MaxIOps": "20000",
-      "redundancy": "LRS",
-      "name": "P80",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "20000",
+      "MaxBurstIops": null,
+      "MinIOps": "20000",
+      "name": "P80",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "16384",
+      "tier": "Premium",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "32767",
+      "MinBandwidthMBps": "900",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "900"
     }
   },
@@ -52698,20 +52698,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "16384",
-      "MaxSizeGiB": "32767",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "20000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "900",
-      "MaxIOps": "20000",
-      "redundancy": "ZRS",
-      "name": "P80",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Premium",
-      "MaxValueOfMaxShares": "10",
+      "MaxIOps": "20000",
+      "MaxBurstIops": null,
+      "MinIOps": "20000",
+      "name": "P80",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "16384",
+      "tier": "Premium",
+      "redundancy": "ZRS",
+      "MaxSizeGiB": "32767",
+      "MinBandwidthMBps": "900",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "10",
       "MaxBandwidthMBps": "900"
     }
   },
@@ -54266,16 +54266,16 @@
       }
     ],
     "specs": {
-      "name": "E1",
-      "MaxSizeGiB": "4",
-      "MinSizeGiB": "0",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "4",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E1",
+      "redundancy": "LRS",
+      "MinSizeGiB": "0"
     }
   },
   "E1_ZRS": {
@@ -55233,16 +55233,16 @@
       }
     ],
     "specs": {
-      "name": "E1",
-      "MaxSizeGiB": "4",
-      "MinSizeGiB": "0",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "4",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E1",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "0"
     }
   },
   "E10_LRS": {
@@ -56862,16 +56862,16 @@
       }
     ],
     "specs": {
-      "name": "E10",
-      "MaxSizeGiB": "128",
-      "MinSizeGiB": "64",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "128",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E10",
+      "redundancy": "LRS",
+      "MinSizeGiB": "64"
     }
   },
   "E10_ZRS": {
@@ -57829,16 +57829,16 @@
       }
     ],
     "specs": {
-      "name": "E10",
-      "MaxSizeGiB": "128",
-      "MinSizeGiB": "64",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "128",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E10",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "64"
     }
   },
   "E15_LRS": {
@@ -59436,16 +59436,16 @@
       }
     ],
     "specs": {
-      "name": "E15",
-      "MaxSizeGiB": "256",
-      "MinSizeGiB": "128",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "256",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E15",
+      "redundancy": "LRS",
+      "MinSizeGiB": "128"
     }
   },
   "E15_ZRS": {
@@ -60403,16 +60403,16 @@
       }
     ],
     "specs": {
-      "name": "E15",
-      "MaxSizeGiB": "256",
-      "MinSizeGiB": "128",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "256",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E15",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "128"
     }
   },
   "E2_LRS": {
@@ -61988,16 +61988,16 @@
       }
     ],
     "specs": {
-      "name": "E2",
-      "MaxSizeGiB": "8",
-      "MinSizeGiB": "4",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "8",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E2",
+      "redundancy": "LRS",
+      "MinSizeGiB": "4"
     }
   },
   "E2_ZRS": {
@@ -62955,16 +62955,16 @@
       }
     ],
     "specs": {
-      "name": "E2",
-      "MaxSizeGiB": "8",
-      "MinSizeGiB": "4",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "8",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E2",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "4"
     }
   },
   "E20_LRS": {
@@ -64562,16 +64562,16 @@
       }
     ],
     "specs": {
-      "name": "E20",
-      "MaxSizeGiB": "512",
-      "MinSizeGiB": "256",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "512",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E20",
+      "redundancy": "LRS",
+      "MinSizeGiB": "256"
     }
   },
   "E20_ZRS": {
@@ -65529,16 +65529,16 @@
       }
     ],
     "specs": {
-      "name": "E20",
-      "MaxSizeGiB": "512",
-      "MinSizeGiB": "256",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "512",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E20",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "256"
     }
   },
   "E3_LRS": {
@@ -67114,16 +67114,16 @@
       }
     ],
     "specs": {
-      "name": "E3",
-      "MaxSizeGiB": "16",
-      "MinSizeGiB": "8",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "16",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E3",
+      "redundancy": "LRS",
+      "MinSizeGiB": "8"
     }
   },
   "E3_ZRS": {
@@ -68081,16 +68081,16 @@
       }
     ],
     "specs": {
-      "name": "E3",
-      "MaxSizeGiB": "16",
-      "MinSizeGiB": "8",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "16",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E3",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "8"
     }
   },
   "E30_LRS": {
@@ -69688,16 +69688,16 @@
       }
     ],
     "specs": {
-      "name": "E30",
-      "MaxSizeGiB": "1024",
-      "MinSizeGiB": "512",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "1024",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E30",
+      "redundancy": "LRS",
+      "MinSizeGiB": "512"
     }
   },
   "E30_ZRS": {
@@ -70655,16 +70655,16 @@
       }
     ],
     "specs": {
-      "name": "E30",
-      "MaxSizeGiB": "1024",
-      "MinSizeGiB": "512",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "1024",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E30",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "512"
     }
   },
   "E4_LRS": {
@@ -72262,16 +72262,16 @@
       }
     ],
     "specs": {
-      "name": "E4",
-      "MaxSizeGiB": "32",
-      "MinSizeGiB": "16",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "32",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E4",
+      "redundancy": "LRS",
+      "MinSizeGiB": "16"
     }
   },
   "E4_ZRS": {
@@ -73229,16 +73229,16 @@
       }
     ],
     "specs": {
-      "name": "E4",
-      "MaxSizeGiB": "32",
-      "MinSizeGiB": "16",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "32",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E4",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "16"
     }
   },
   "E40_LRS": {
@@ -74814,16 +74814,16 @@
       }
     ],
     "specs": {
-      "name": "E40",
-      "MaxSizeGiB": "2048",
-      "MinSizeGiB": "1024",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "2048",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E40",
+      "redundancy": "LRS",
+      "MinSizeGiB": "1024"
     }
   },
   "E40_ZRS": {
@@ -75781,16 +75781,16 @@
       }
     ],
     "specs": {
-      "name": "E40",
-      "MaxSizeGiB": "2048",
-      "MinSizeGiB": "1024",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "2048",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E40",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "1024"
     }
   },
   "E50_LRS": {
@@ -77366,16 +77366,16 @@
       }
     ],
     "specs": {
-      "name": "E50",
-      "MaxSizeGiB": "4096",
-      "MinSizeGiB": "2048",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "4096",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E50",
+      "redundancy": "LRS",
+      "MinSizeGiB": "2048"
     }
   },
   "E50_ZRS": {
@@ -78333,16 +78333,16 @@
       }
     ],
     "specs": {
-      "name": "E50",
-      "MaxSizeGiB": "4096",
-      "MinSizeGiB": "2048",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "4096",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "5",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E50",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "2048"
     }
   },
   "E6_LRS": {
@@ -79918,16 +79918,16 @@
       }
     ],
     "specs": {
-      "name": "E6",
-      "MaxSizeGiB": "64",
-      "MinSizeGiB": "32",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "64",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "LRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E6",
+      "redundancy": "LRS",
+      "MinSizeGiB": "32"
     }
   },
   "E6_ZRS": {
@@ -80885,16 +80885,16 @@
       }
     ],
     "specs": {
-      "name": "E6",
-      "MaxSizeGiB": "64",
-      "MinSizeGiB": "32",
       "MaxIOps": "500",
-      "MinIOps": "500",
+      "MaxSizeGiB": "64",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "100",
-      "redundancy": "ZRS",
+      "MinIOps": "500",
       "MaxValueOfMaxShares": "3",
       "MinBandwidthMBps": "100",
-      "tier": "StandardSSD"
+      "name": "E6",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "32"
     }
   },
   "E60_LRS": {
@@ -82448,16 +82448,16 @@
       }
     ],
     "specs": {
-      "name": "E60",
-      "MaxSizeGiB": "8192",
-      "MinSizeGiB": "4096",
       "MaxIOps": "2000",
-      "MinIOps": "2000",
+      "MaxSizeGiB": "8192",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "400",
-      "redundancy": "LRS",
+      "MinIOps": "2000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "400",
-      "tier": "StandardSSD"
+      "name": "E60",
+      "redundancy": "LRS",
+      "MinSizeGiB": "4096"
     }
   },
   "E60_ZRS": {
@@ -83415,16 +83415,16 @@
       }
     ],
     "specs": {
-      "name": "E60",
-      "MaxSizeGiB": "8192",
-      "MinSizeGiB": "4096",
       "MaxIOps": "2000",
-      "MinIOps": "2000",
+      "MaxSizeGiB": "8192",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "400",
-      "redundancy": "ZRS",
+      "MinIOps": "2000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "400",
-      "tier": "StandardSSD"
+      "name": "E60",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "4096"
     }
   },
   "E70_LRS": {
@@ -84978,16 +84978,16 @@
       }
     ],
     "specs": {
-      "name": "E70",
-      "MaxSizeGiB": "16384",
-      "MinSizeGiB": "8192",
       "MaxIOps": "4000",
-      "MinIOps": "4000",
+      "MaxSizeGiB": "16384",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "600",
-      "redundancy": "LRS",
+      "MinIOps": "4000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "600",
-      "tier": "StandardSSD"
+      "name": "E70",
+      "redundancy": "LRS",
+      "MinSizeGiB": "8192"
     }
   },
   "E70_ZRS": {
@@ -85945,16 +85945,16 @@
       }
     ],
     "specs": {
-      "name": "E70",
-      "MaxSizeGiB": "16384",
-      "MinSizeGiB": "8192",
       "MaxIOps": "4000",
-      "MinIOps": "4000",
+      "MaxSizeGiB": "16384",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "600",
-      "redundancy": "ZRS",
+      "MinIOps": "4000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "600",
-      "tier": "StandardSSD"
+      "name": "E70",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "8192"
     }
   },
   "E80_LRS": {
@@ -87508,16 +87508,16 @@
       }
     ],
     "specs": {
-      "name": "E80",
-      "MaxSizeGiB": "32767",
-      "MinSizeGiB": "16384",
       "MaxIOps": "6000",
-      "MinIOps": "6000",
+      "MaxSizeGiB": "32767",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "750",
-      "redundancy": "LRS",
+      "MinIOps": "6000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "750",
-      "tier": "StandardSSD"
+      "name": "E80",
+      "redundancy": "LRS",
+      "MinSizeGiB": "16384"
     }
   },
   "E80_ZRS": {
@@ -88475,16 +88475,16 @@
       }
     ],
     "specs": {
-      "name": "E80",
-      "MaxSizeGiB": "32767",
-      "MinSizeGiB": "16384",
       "MaxIOps": "6000",
-      "MinIOps": "6000",
+      "MaxSizeGiB": "32767",
+      "tier": "StandardSSD",
       "MaxBandwidthMBps": "750",
-      "redundancy": "ZRS",
+      "MinIOps": "6000",
       "MaxValueOfMaxShares": "10",
       "MinBandwidthMBps": "750",
-      "tier": "StandardSSD"
+      "name": "E80",
+      "redundancy": "ZRS",
+      "MinSizeGiB": "16384"
     }
   },
   "S10_LRS": {
@@ -90016,20 +90016,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "64",
-      "MaxSizeGiB": "128",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S10",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "1",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S10",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "64",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "128",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "1",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -91562,20 +91562,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "128",
-      "MaxSizeGiB": "256",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S15",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "1",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S15",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "128",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "256",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "1",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -93108,20 +93108,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "256",
-      "MaxSizeGiB": "512",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S20",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "2",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S20",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "256",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "512",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "2",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -94654,20 +94654,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "512",
-      "MaxSizeGiB": "1024",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S30",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S30",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "512",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "1024",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -96200,20 +96200,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "0",
-      "MaxSizeGiB": "32",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S4",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "1",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S4",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "0",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "32",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "1",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -97746,20 +97746,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "1024",
-      "MaxSizeGiB": "2048",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S40",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S40",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "1024",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "2048",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -99292,20 +99292,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "2048",
-      "MaxSizeGiB": "4096",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S50",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S50",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "2048",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "4096",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -100838,20 +100838,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "32",
-      "MaxSizeGiB": "64",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "500",
-      "redundancy": "LRS",
-      "name": "S6",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "1",
+      "MaxIOps": "500",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S6",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "32",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "64",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "1",
       "MaxBandwidthMBps": "60"
     }
   },
@@ -102384,20 +102384,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "4096",
-      "MaxSizeGiB": "8192",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "500",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "60",
-      "MaxIOps": "1300",
-      "redundancy": "LRS",
-      "name": "S60",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "1300",
+      "MaxBurstIops": null,
+      "MinIOps": "500",
+      "name": "S60",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "4096",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "8192",
+      "MinBandwidthMBps": "60",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "300"
     }
   },
@@ -103930,20 +103930,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "8192",
-      "MaxSizeGiB": "16384",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "1300",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "300",
-      "MaxIOps": "2000",
-      "redundancy": "LRS",
-      "name": "S70",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "2000",
+      "MaxBurstIops": null,
+      "MinIOps": "1300",
+      "name": "S70",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "8192",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "16384",
+      "MinBandwidthMBps": "300",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "500"
     }
   },
@@ -105476,20 +105476,20 @@
       }
     ],
     "specs": {
-      "MinSizeGiB": "16384",
-      "MaxSizeGiB": "32767",
       "MaxBurstBandwidthMBps": null,
-      "MinIOps": "2000",
-      "BurstCreditBucketSizeInIO": null,
-      "MaxBurstIops": null,
-      "MinBandwidthMBps": "500",
-      "MaxIOps": "2000",
-      "redundancy": "LRS",
-      "name": "S80",
       "BurstCreditBucketSizeInGiB": null,
-      "tier": "Standard",
-      "MaxValueOfMaxShares": "5",
+      "MaxIOps": "2000",
+      "MaxBurstIops": null,
+      "MinIOps": "2000",
+      "name": "S80",
       "MaxBurstDurationInMin": null,
+      "MinSizeGiB": "16384",
+      "tier": "Standard",
+      "redundancy": "LRS",
+      "MaxSizeGiB": "32767",
+      "MinBandwidthMBps": "500",
+      "BurstCreditBucketSizeInIO": null,
+      "MaxValueOfMaxShares": "5",
       "MaxBandwidthMBps": "500"
     }
   },
@@ -109208,28 +109208,28 @@
       }
     ],
     "specs": {
-      "MaxSizeGiB": "65536",
-      "redundancy": "LRS",
-      "MaxValueOfMaxShares": "15",
+      "MaxIopsReadOnly": "400000",
       "PlatformFaultDomainCount": "2",
-      "MaxIOSizeKiBps": "256",
+      "MaxBandwidthMBpsReadOnly": "10000",
       "name": "UltraSSD",
       "tier": "UltraSSD",
-      "MaxBandwidthMBpsReadOnly": "10000",
+      "MaxIOpsReadWrite": "400000",
+      "MinIopsReadOnly": "100",
       "MinIopsPerGiBReadWrite": "0",
+      "MinBandwidthMBpsReadOnly": "1",
+      "MaxSizeGiB": "65536",
+      "MaxIopsPerGiBReadOnly": "1000",
+      "MaxIOSizeKiBps": "256",
+      "MinSizeGiB": "4",
+      "MaxValueOfMaxShares": "15",
+      "MaxIopsPerGiBReadWrite": "1000",
+      "MinIOpsReadWrite": "100",
+      "MinIOSizeKiBps": "0",
+      "BillingPartitionSizes": "4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536",
       "MaxBandwidthMBpsReadWrite": "10000",
       "MinIopsPerGiBReadOnly": "0",
-      "MinSizeGiB": "4",
-      "MinBandwidthMBpsReadOnly": "1",
-      "MinIopsReadOnly": "100",
-      "BillingPartitionSizes": "4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536",
-      "MaxIopsPerGiBReadOnly": "1000",
-      "MaxIOpsReadWrite": "400000",
-      "MaxIopsReadOnly": "400000",
-      "MaxIopsPerGiBReadWrite": "1000",
-      "MinBandwidthMBpsReadWrite": "1",
-      "MinIOSizeKiBps": "0",
-      "MinIOpsReadWrite": "100"
+      "redundancy": "LRS",
+      "MinBandwidthMBpsReadWrite": "1"
     }
   }
 }
